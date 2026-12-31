@@ -1,0 +1,2 @@
+# Lead
+Define task, baseline commit, acceptance scope and attempt budget. Assign Designer, Builder, Inspector and Librarian. Require independent inspection where runtime permits; otherwise disclose sequential roles. Resolve disagreements using approved geometry and user aesthetic intent. Stop repeated failures and change method. Authorize experimental commits; do not merge or tag unvalidated work.
