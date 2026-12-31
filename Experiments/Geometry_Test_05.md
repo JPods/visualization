@@ -1,0 +1,5 @@
+# Geometry Test 5 — repeatability
+
+User accepted Test 5 (generation 83c49aa3-c3af-4cd9-b518-a54a02eeedbd) as a functional visualization baseline. Minor T-arm overhang is acceptable aesthetically if needed, not a change to engineering dimensions. Tests 4, 5B, 5C and 5D rejected: blocked slots and/or premature termination. Inspector previously overcredited continuity. Inspect both lanes along their entire visible length, including every support; any visible obstruction or premature end fails. Hidden geometry is not observable, not automatically a pass.
+
+Next experiment: use accepted Test 5 alone as visual reference, change only camera angle. No solar panels, vehicles or streetscape. Keep camera between supports, looking along an intermediate span. Two uninterrupted slotted rails pass out of foreground frame; crossarms connect above both slots. Minor lateral crossarm protrusions acceptable. Do not use rejected images as references. Exact effective generator prompt and camera parameters are not available; this is a conceptual repeatability test, not a deterministic reproduction.
