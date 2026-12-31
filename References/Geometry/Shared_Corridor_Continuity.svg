@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 265">
+<title>Shared corridor continuity — simplified schematic derived from aerialperspective.svg</title>
+<rect width="360" height="265" fill="#e7edf3"/>
+<path d="M180 25L0 265H360Z" fill="#d3d7db"/>
+<path d="M180 25L115 265H143Z" fill="#448d66"/>
+<path d="M180 25L143 265H164Z" fill="#87a86b"/>
+<path d="M180 25L164 265H360Z" fill="#626b75"/>
+<path d="M180 25L235 265" stroke="white" stroke-width="2" stroke-dasharray="12 10"/>
+<g stroke="#b5bdc5" fill="none"><path d="M165.96 68.2V51.1M159.48 51.1H172.44" stroke-width="2"/><path d="M152.7 109V75.75M140.1 75.75H165.3" stroke-width="4"/><path d="M133.2 169V112M111.6 112H154.8" stroke-width="7"/><path d="M109.8 241V155.5M77.4 155.5H142.2" stroke-width="11"/></g>
+<path d="M180 25L-3.257 258.338M180 25L111.381 267.344" stroke="#edf2f6" stroke-width="7" fill="none"/>
+<path d="M180 25L-3.257 258.338M180 25L111.381 267.344" stroke="#657586" stroke-width="1.5" fill="none"/>
+<g font-family="sans-serif" font-size="10" fill="#20384c"><text x="8" y="15">Common route direction</text><text x="8" y="115">Elevated guideways</text><text x="12" y="177">Sidewalk</text><text x="135" y="228">Bike lane</text><text x="155" y="196">Barrier</text><text x="263" y="244" fill="white">Vehicle lanes</text></g></svg>
