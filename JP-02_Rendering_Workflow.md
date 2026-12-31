@@ -20,3 +20,8 @@ Create a photorealistic JPods architectural visualization of [LOCATION], from [V
 - [ ] Correct vehicle dimensions, two shafts, both lanes populated, irregular spacing.
 - [ ] Materials, shadows and occlusion credible; location represented accurately or labeled conceptual.
 - [ ] Editable master, preview, parameters and log saved; approval scope recorded.
+
+## Task-specific prompt addendum (0.1.1)
+Create an attractive, vibrant, walkable community in which JPods is a subtle enabling feature. Prioritize architectural appeal, recognizable surroundings and credible relative scale over manufacturing detail. Use JP-04 for styling and select only relevant references. Use original CAD as a source for simplified exterior assets, not as a requirement to render internal mechanisms. For a city view, use the approved geometry, vehicle appearance reference and relevant site background. For educational graphics, use JP-05 and JP-06 instead of loading unrelated CAD.
+
+Review aesthetic quality separately from geometry and site alignment. Do not label a conceptual rendering as engineering certification.

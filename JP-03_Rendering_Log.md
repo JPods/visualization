@@ -23,3 +23,10 @@ Correct Plano column scale, preserving approved median alignment. Then refine ve
 - Checklist results / defects / assumptions:
 - Approval (geometry, alignment, scale, realism separately):
 - Next action:
+
+## 0.1.1 reference update — 2026-12-31
+- User clarified that aesthetics are more important than engineering detail for architectural images; retain credible geometry and scale.
+- Added historical visual standard (December 4), including compact offline stations, open traffic circles, walkable mesh and educational graphics.
+- Added urban clearance illustration as scale-only reference; its 2.2 m assembly and 2.5 × 1.4 × 1.8 m pods differ from JP-01. Do not use it to replace master dimensions.
+- Added vehicle appearance reference and two original STEP files to the asset register. Conversion and visual inspection of CAD remain pending.
+- No changes to approved SVG geometry or Plano alignment. Six-meter visual scale remains unresolved.
