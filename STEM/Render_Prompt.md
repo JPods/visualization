@@ -1,0 +1,18 @@
+# Copyable student rendering prompt
+
+Using my City_Brief and city photo, show a realistic, appealing future street that prioritizes people. Preserve recognizable buildings, street perspective, local character, public access and the chosen route. This is a conceptual illustration, not an existing system or approved plan.
+
+Use `References/Guideway.png` and `References/EndView.svg` for geometry; use `References/Vehicle.webp` for vehicle styling. If any reference is inaccessible, ask me to attach it rather than inventing missing geometry.
+
+- Suspended JPods only. 6 m nominal tapered columns (0.8 m base, 0.5 m top); about 30 m spacing. Keep columns centered on the intended route, usually the median. The 4 m T crossarm is above two independent, parallel 500 mm square guideways; the lanes attach beneath the last 0.5 m of each end. Their centers are 1.75 m from the column centerline, 3.5 m apart. Each lane has an unobstructed 200 mm bottom slot; nothing crosses underneath. Both guideways continue beyond the image or naturally into the distance. One shared 4 m wide canopy of contiguous photovoltaic panels with a simple transverse arc; no canopy over traffic circles.
+- Compact, beautiful 2.6 × 1.55 × 1.60 m pods, rounded and sculpted like the supplied vehicle. Long axis and two vertical slender suspension shafts parallel to the guideway, bogies hidden inside it. Both shafts attach to the same lane. Typically up to four people, two facing rows, one private travel party, no shared cabin with strangers. Show people sized like people in cars and on the street, considering depth and perspective. Use a natural inclusive mix of races, ages and abilities.
+- Vehicles on both lanes going opposite directions, with irregular spacing and varying occupancy; some may be empty. Make the infrastructure a subtle enabling feature, not the dominant subject.
+- Show JPods providing middle-mile mobility and protected cycling, accessible sidewalks, and proximity providing last-mile mobility. Where appropriate, reallocate former motor-vehicle lanes or excess parking to bike paths, wider sidewalks, planting or other useful land. Retain realistic remaining car access. The 60% reduction in car-miles is a scenario to investigate, not a claim that every street can lose exactly 60% of its lanes.
+- Correct occlusion: a nearer car hides a column behind it. Columns never appear rooted in cars or block accessible paths. Maintain relative scale of cars, pods, people and buildings. Preserve existing infrastructure unless a change is specified in the brief.
+
+Render an attractive daytime architectural image. Keep this separate from the original. Describe the assumed route and note visual uncertainty. After each edit, check all earlier requirements; do not silently change geometry to make the image prettier.
+
+## 0.1.3 — non-negotiable details
+The two short vertical connector shafts are at opposite ends of the roof longitudinal centerline. Each emerges from the center of the SAME guideway underside slot (not side/edge). Bogies are hidden inside the guideway. No third shaft. Keep the far lane equally offset from the centered column and cover both lanes with the single arch. All pods have the same actual dimensions; compare projected size at similar depth. Scale passengers naturally, with no giant heads. Both beams and canopy continue beyond the crop. If an image tool drifts, repair one issue at a time and recheck all geometry.
+
+Think of JPods as horizontal elevators moving on upside-down roads: the bottom slot is the exact line of travel. The roof datum should be parallel to the underside of its guideway on a straight, level segment. Keep the shaft gap short. The solar collectors are accessories above the roads, not the roads themselves.

@@ -1,0 +1,63 @@
+{
+  "standard": "JP-AV-01",
+  "version": "0.1.3",
+  "units": "m",
+  "scope": "nominal conceptual visualization geometry, not construction certification",
+  "column": {
+    "height": 6.0,
+    "base_diameter": 0.8,
+    "top_diameter": 0.5,
+    "typical_spacing": 30.0,
+    "centered_between_guideways": true
+  },
+  "crossarm": {
+    "width": 4.0,
+    "above_guideways": true,
+    "outer_attachment_length": 0.5,
+    "orientation": "perpendicular to local travel tangent"
+  },
+  "guideways": {
+    "count": 2,
+    "width": 0.5,
+    "height": 0.5,
+    "centerline_offsets": [
+      -1.75,
+      1.75
+    ],
+    "centerline_separation": 3.5,
+    "bottom_slot_width": 0.2,
+    "bottom_slot_location": "centered, continuous",
+    "continuous_in_through_route": true
+  },
+  "solar_canopy": {
+    "count": 1,
+    "projected_width": 4.0,
+    "covers_both_guideways": true,
+    "transverse_arc_rise_provisional": 0.65,
+    "over_traffic_circles": false
+  },
+  "pod": {
+    "length": 2.6,
+    "width": 1.55,
+    "height": 1.6,
+    "typical_occupancy": 4,
+    "seat_arrangement": "two rows of two facing each other",
+    "private_travel_party": true,
+    "long_axis": "coincident with centerline of one guideway",
+    "shaft_count": 2,
+    "shaft_position": "short vertical shafts near each longitudinal end, on roof centerline entering centered slot of same guideway",
+    "shaft_length": "short; no numerical specification approved",
+    "bogies": "hidden inside guideway",
+    "same_nominal_dimensions_both_lanes": true,
+    "roof_alignment": "roof datum parallel to guideway underside on straight level segments"
+  },
+  "traffic": {
+    "bidirectional": true,
+    "spacing": "irregular",
+    "occupancy": "varied including empty"
+  },
+  "traffic_circle": {
+    "typical_diameter": 15.0,
+    "conceptual_minimum_diameter": 5.0
+  }
+}

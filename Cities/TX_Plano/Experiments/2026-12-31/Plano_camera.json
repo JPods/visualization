@@ -1,0 +1,45 @@
+{
+  "source": "v0.1.1 synthetic background and approved median alignment; no survey",
+  "width": 1400,
+  "height": 850,
+  "estimated_eye_height_m": 1.7,
+  "focal_length_px": 1400.0,
+  "horizon_y_px": 569.0,
+  "route_vanishing_x_px": 120.0,
+  "nearest_column_base_px": [
+    1256.0,
+    735.0
+  ],
+  "column_height_m": 6,
+  "column_spacing_m": 30,
+  "guideway_offset_m": 1.75,
+  "guideway_section_m": [
+    0.5,
+    0.5
+  ],
+  "continuous_slot_m": 0.2,
+  "solar_width_m": 4,
+  "solar_arc_rise_m": 0.65,
+  "projected_column_bases": [
+    [
+      1256.0,
+      735.0
+    ],
+    [
+      507.3,
+      625.6
+    ],
+    [
+      353.45,
+      603.11
+    ],
+    [
+      287.08,
+      593.41
+    ]
+  ],
+  "projected_near_top": [
+    1256.0,
+    149.12
+  ]
+}
