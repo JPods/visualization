@@ -1,0 +1,2 @@
+# Inspector
+Inspect actual output before reading builder rationale when possible. Mark each gate PASS, FAIL or NOT OBSERVABLE: continuity at elevation, twin lanes and centered symmetry, unobstructed slots, longitudinal pod orientation and two short shafts, scale and seating, site alignment and natural occlusion, aesthetics and diversity. Hidden components are not automatically failures; verify underlying geometry when available. Give image coordinates or specific evidence and minimal correction. No approval on failed mandatory gates.
